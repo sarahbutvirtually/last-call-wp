@@ -1,0 +1,45 @@
+# WordPress uploads directory (user-generated content)
+uploads/
+
+# WordPress plugins (should be managed via composer or manual installation)
+plugins/
+
+# WordPress upgrade directory
+upgrade/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment files (if you add any)
+.env
+.env.local
+.env.*.local
+
+# Node modules (if you use any build tools)
+node_modules/
+
+# Build directories (if you use any build tools)
+dist/
+build/
+
+# Cache directories
+.cache/
+.wp-cli/

@@ -1,0 +1,42 @@
+/*
+Theme Name: last-call-theme
+Theme URI: https://example.com/last-call-theme
+Author: You
+Author URI: https://example.com
+Description: Custom theme for "Last Call" one-page sales site. Tailwind via CDN for development.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: last-call
+*/
+
+:root{
+  --font-heading: "Obviously", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --font-body: "Sofia Pro Soft", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+  /* replace these with your exact Figma hex codes */
+  --color-neutral-white: #fdfdf6;
+  --color-neutral-merlot: #2b0003;
+
+  --color-brand-tan: #e8c0a2;
+  --color-brand-olive: #b5a62e;
+  --color-brand-pink: #cf4f83;
+  --color-brand-red: #e52b18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-neutral-white);
+  color: var(--color-neutral-merlot);
+  line-height: 1.25;
+  margin: 0;
+  padding: 0;
+}
